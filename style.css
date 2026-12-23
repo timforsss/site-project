@@ -1,0 +1,475 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #FFFFFF;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Контейнер: ширина контента 1344px + поля по 48px = 1440px */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+/* --- Шапка --- */
+.header {
+  background-color: #07853E;
+  height: 76px;
+  display: flex;
+  align-items: center;
+}
+
+.header__inner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav__link {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.nav__link:hover {
+  opacity: 0.85;
+}
+
+.cart-btn {
+  background-color: #FFFFFF;
+  color: #07853E;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, background-color 0.2s;
+}
+
+.cart-btn:hover {
+  background-color: #F3F4F6;
+}
+
+/* --- Общие кнопки --- */
+.btn-primary {
+  background-color: #07853E;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #066C32;
+}
+
+/* --- Первый экран (Hero) --- */
+.hero {
+  padding: 48px 0 64px;
+}
+
+.hero__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.hero__content {
+  max-width: 630px;
+}
+
+.hero__eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #07853E;
+  margin-bottom: 16px;
+}
+
+.hero__title {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+.hero__desc {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #6B7280;
+  margin-bottom: 32px;
+}
+
+/* Кнопка 207x52 из макета */
+.hero__btn {
+  width: 207px;
+  height: 52px;
+  padding: 0 24px;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero__note {
+  font-size: 13px;
+  color: #9CA3AF;
+}
+
+.hero__image-wrap {
+  flex: 1;
+  max-width: 680px;
+}
+
+.hero__image {
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  background-color: #F3F4F6;
+}
+
+/* --- Заголовки разделов --- */
+.section__title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111827;
+  margin-bottom: 8px;
+}
+.section__subtitle {
+  font-size: 15px;
+  color: #6B7280;
+  margin-bottom: 28px;
+}
+
+/* --- Свежие хиты --- */
+.hits {
+  padding: 40px 0 64px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card__img-box {
+  width: 100%;
+  height: 240px;
+  background-color: #E5E7EB;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.product-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card__title {
+  font-size: 16px;
+  font-weight: 400;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+.product-card__meta {
+  font-size: 13px;
+  color: #9CA3AF;
+  margin-bottom: 14px;
+}
+
+.product-card__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.product-card__price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #07853E;
+}
+
+.product-card__old-price {
+  font-size: 14px;
+  color: #9CA3AF;
+  text-decoration: line-through;
+}
+
+.product-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.star {
+  color: #F59E0B;
+  font-size: 15px;
+}
+
+.rating-val {
+  font-weight: 700;
+  color: #111827;
+}
+
+.rating-count {
+  color: #9CA3AF;
+}
+
+.product-card__btn {
+  width: 100%;
+  height: 44px;
+}
+
+/* --- Свежие впечатления (Отзывы) --- */
+.reviews {
+  padding: 40px 0 80px;
+}
+
+.reviews__overall {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.reviews__score {
+  font-weight: 700;
+  color: #111827;
+}
+
+.reviews__total {
+  color: #6B7280;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.review-card {
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.review-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.review-card__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #E6F4EC;
+  color: #07853E;
+  font-weight: 700;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-card__name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.review-card__date {
+  font-size: 12px;
+  color: #9CA3AF;
+}
+
+.review-card__stars {
+  color: #F59E0B;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.review-card__text {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #374151;
+  margin-bottom: 16px;
+}
+
+.review-card__bought {
+  font-size: 12px;
+  color: #9CA3AF;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.check-icon {
+  color: #07853E;
+  font-weight: 700;
+}
+
+/* --- Подвал (Footer) --- */
+.footer {
+  border-top: 1px solid #F3F4F6;
+  padding: 56px 0 40px;
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 56px;
+}
+
+.footer__logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.footer__slogan {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #9CA3AF;
+}
+
+.footer__contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer__contact-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.footer__phone {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111827;
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+
+.footer__hours {
+  font-size: 12px;
+  color: #9CA3AF;
+  margin-bottom: 16px;
+}
+
+.footer__chat-btn {
+  padding: 10px 18px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  border-top: 1px solid #F3F4F6;
+  font-size: 12px;
+  color: #9CA3AF;
+}
+
+.footer__links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer__links a {
+  color: #9CA3AF;
+  text-decoration: none;
+}
+
+.footer__links a:hover {
+  color: #4B5563;
+}
+
+.btn-top {
+  background-color: #1F2937;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 12px;
+  transition: background-color 0.2s;
+}
+
+.btn-top:hover {
+  background-color: #111827;
+}
